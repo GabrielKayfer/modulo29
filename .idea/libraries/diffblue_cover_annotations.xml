@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="diffblue.cover.annotations" type="repository">
+    <properties maven-id="com.diffblue.cover:cover-annotations:1.9.0" />
+    <CLASSES>
+      <root url="jar://$MAVEN_REPOSITORY$/com/diffblue/cover/cover-annotations/1.9.0/cover-annotations-1.9.0.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
